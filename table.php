@@ -2,7 +2,7 @@
 // Table extension, https://github.com/schulle4u/yellow-table
 
 class YellowTable {
-    const VERSION = "0.9.3";
+    const VERSION = "1.0.0";
     public $yellow;         //access to API
     
     // Handle initialisation

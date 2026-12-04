@@ -1,4 +1,4 @@
-# Table 0.9.3
+# Table 1.0.0
 
 Create tables from CSV data. Developed by Steffen Schultz.
 
@@ -60,5 +60,3 @@ The following settings can be configured in file `system/extensions/yellow-syste
 `TableFirstRowHeader` = use first line of table file as table header, 1 or 0  
 `TableFunctions` = Enable row filtering, column sorting and pagination functions, 1 or 0  
 `TableRowsPerPage` = Number of rows for pagination, a value greater than 0 enables the function  
-
-Do yu have questions? [Get help](https://datenstrom.se/yellow/help/).

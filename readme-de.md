@@ -1,4 +1,4 @@
-# Table 0.9.3
+# Table 1.0.0
 
 Erstellt Tabellen aus CSV-Daten. Entwickelt von Steffen Schultz.
 
@@ -60,5 +60,3 @@ Die folgenden Einstellungen können in der Datei `system/extensions/yellow-syste
 `TableFirstRowHeader` = Benutze die erste Zeile der Tabellendatei als Spaltenüberschrift, 1 oder 0  
 `TableFunctions` = Schaltet Filter-, Sortierungs und Paginierungsfunktionen ein, 1 oder 0  
 `TableRowsPerPage` = Zeilenanzahl für die Paginierung, ein Wert größer als 0 aktiviert die Funktion  
-
-Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).
