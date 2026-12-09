@@ -1,6 +1,6 @@
 # Table 1.0.0
 
-Erstellt Tabellen aus CSV-Daten. Entwickelt von Steffen Schultz.
+Erstellt Tabellen aus CSV-Daten. Erweiterung für Yellow. Entwickelt von Steffen Schultz.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto"></p>
 

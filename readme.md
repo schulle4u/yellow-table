@@ -1,6 +1,6 @@
 # Table 1.0.0
 
-Create tables from CSV data. Developed by Steffen Schultz.
+Create tables from CSV data. Extension for Yellow. Developed by Steffen Schultz.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot"></p>
 
